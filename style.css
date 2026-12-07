@@ -33,7 +33,7 @@ a:hover{color:var(--accent);text-decoration-color:var(--accent)}
 .skip:focus{left:1rem;top:1rem}
 
 .top{padding-block:clamp(2.6rem,7vw,5rem) clamp(1.6rem,3vw,2.4rem);border-bottom:1px solid var(--line)}
-.tag{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 clamp(1rem,2vw,1.6rem)}
+.tag{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 clamp(1rem,2vw,1.6rem)}
 .tag span{color:#4a5058;margin-inline:.35em}
 h1{margin:0;font-size:clamp(2.4rem,8vw,4.6rem);line-height:.98;letter-spacing:-.03em;font-weight:600}
 .sub{max-width:56ch;margin:1rem 0 0;color:var(--muted);font-size:clamp(1.02rem,1rem + 0.4vw,1.2rem)}
@@ -46,7 +46,7 @@ h1{margin:0;font-size:clamp(2.4rem,8vw,4.6rem);line-height:.98;letter-spacing:-.
 .rail a[aria-current="true"]{color:var(--ink);border-left-color:var(--accent)}
 .rail .n{color:#575d66;min-width:1.6em}
 .rail a[aria-current="true"] .n{color:var(--accent)}
-.railnote{font-size:.72rem;color:#6d737c;line-height:1.7;margin:1.6rem 0 0;padding-top:1.2rem;border-top:1px solid var(--line)}
+.railnote{font-size:.76rem;color:#6d737c;line-height:1.7;margin:1.6rem 0 0;padding-top:1.2rem;border-top:1px solid var(--line)}
 
 main{max-width:64ch}
 .clause{padding-block:clamp(2rem,4vw,3.2rem);border-top:1px solid var(--line)}
@@ -58,7 +58,7 @@ h2 .n{font-size:.8rem;color:var(--accent);letter-spacing:.06em;font-weight:400}
 h3{margin:0 0 .45rem;font-size:1.05rem;font-weight:600;letter-spacing:-.01em}
 
 .grid{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:.7rem 1.6rem;margin:0}
-.grid dt{font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-top:.25rem}
+.grid dt{font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-top:.25rem}
 .grid dd{margin:0}
 
 .gate{padding:1.4rem 0;border-top:1px solid var(--line)}
@@ -76,7 +76,7 @@ h3{margin:0 0 .45rem;font-size:1.05rem;font-weight:600;letter-spacing:-.01em}
 .links{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;margin:0;padding:0;font-size:.8rem}
 
 .foot{border-top:1px solid var(--line);padding-block:clamp(1.8rem,3vw,2.6rem) clamp(2.4rem,5vw,4rem)}
-.foot p{font-size:.74rem;color:#6d737c;margin:0 0 .3rem}
+.foot p{font-size:.78rem;color:#6d737c;margin:0 0 .3rem}
 
 @media (max-width:52rem){
   .layout{grid-template-columns:minmax(0,1fr);gap:1.6rem}
