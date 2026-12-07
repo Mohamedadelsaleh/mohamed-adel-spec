@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How I build — Mohamed Adel</title>
+<meta name="description" content="A one-page spec for how Mohamed Adel, senior front-end engineer, works: scope, stack, quality gates, evidence, and how to check the claims on this page yourself.">
+<meta name="color-scheme" content="dark">
+<meta name="author" content="Mohamed Adel">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="grotesk-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="mono-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How I build — Mohamed Adel">
+<meta property="og:description" content="Scope, quality gates, evidence. A spec, with the page itself as proof.">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="shell">
+    <p class="tag mono">spec <span aria-hidden="true">/</span> mohamed adel <span aria-hidden="true">/</span> rev 1</p>
+    <h1>How I build</h1>
+    <p class="sub">A one-page spec for the way I work: what I take on, what I hold myself to, and how you can check it without taking my word for it.</p>
+  </div>
+</header>
+
+<div class="shell layout">
+  <nav class="rail" aria-label="Clauses">
+    <ol class="mono">
+      <li><a href="#scope"><span class="n">01</span> Scope</a></li>
+      <li><a href="#stack"><span class="n">02</span> Stack</a></li>
+      <li><a href="#gates"><span class="n">03</span> Quality gates</a></li>
+      <li><a href="#evidence"><span class="n">04</span> Evidence</a></li>
+      <li><a href="#contact"><span class="n">05</span> Contact</a></li>
+    </ol>
+    <p class="railnote mono">Senior front-end engineer<br>Cairo, UTC+2<br>8 years</p>
+  </nav>
+
+  <main id="main">
+
+    <section class="clause" id="scope" aria-labelledby="scope-h">
+      <h2 id="scope-h"><span class="n mono" aria-hidden="true">01</span> Scope</h2>
+      <p class="lead">Front-end work on products where the interface is the product: dashboards people stare at all day, libraries other teams build on, forms that must not lose anyone's data.</p>
+      <p>I own a feature from the requirements conversation to the release: the component structure, the state, the loading and error paths, the review, and the part after the deploy where something turns out to be wrong. I work directly with designers, backend engineers and the people who will use the thing.</p>
+      <p>Since July 2025 that has meant leading frontend at Brentford FC on the club's internal and fan-facing platforms. Before that, three years at Trufla Technology on insurance software, promoted to Senior in March 2024. I also teach React at ITI, which keeps the fundamentals sharp.</p>
+      <p class="note">Not in scope: backend ownership, infrastructure, design ownership. I work alongside people who do those, and I would rather say so than pretend otherwise.</p>
+    </section>
+
+    <section class="clause" id="stack" aria-labelledby="stack-h">
+      <h2 id="stack-h"><span class="n mono" aria-hidden="true">02</span> Stack</h2>
+      <dl class="grid">
+        <dt class="mono">Core</dt>
+        <dd>React, Next.js, TypeScript, JavaScript ES6+, HTML, CSS</dd>
+        <dt class="mono">Styling</dt>
+        <dd>SCSS, Tailwind CSS, Material UI, Chakra UI, shadcn/ui, Bootstrap</dd>
+        <dt class="mono">State &amp; data</dt>
+        <dd>Redux Toolkit, Zustand, React Query, React Hook Form, Zod, REST and real-time APIs</dd>
+        <dt class="mono">Also</dt>
+        <dd>React Native, Node.js, Express, SQL Server, MySQL, PostgreSQL, MongoDB, Firebase</dd>
+        <dt class="mono">Tools</dt>
+        <dd>Git, GitHub, GitLab, Docker, Figma, Agile</dd>
+      </dl>
+      <p class="note">Picked by the problem, not by fashion. A form with three fields does not need a state library.</p>
+    </section>
+
+    <section class="clause" id="gates" aria-labelledby="gates-h">
+      <h2 id="gates-h"><span class="n mono" aria-hidden="true">03</span> Quality gates</h2>
+      <p class="lead">Four things I check before I call a piece of work finished. This page is built to the same four, so you can test the claims on the thing you are reading.</p>
+
+      <div class="gate">
+        <h3>Accessibility is not a phase</h3>
+        <p>Semantic landmarks, one heading order, keyboard reachable, visible focus, contrast that passes, nothing that relies on colour alone. At Trufla I built the component library that carried this across the product, which is where the 40% accessibility and maintainability gain came from.</p>
+        <p class="check mono">check this page: tab through it. Skip link, focus rings, landmarks, and the reading order all work with the CSS switched off.</p>
+      </div>
+
+      <div class="gate">
+        <h3>Performance has a budget</h3>
+        <p>A budget before the first component, not a clean-up after launch. At Trufla that showed up as load times down 25% across browsers. Here it shows up as a page with no images, no third-party requests, one small script, and fonts I host myself.</p>
+        <p class="check mono">check this page: <span data-measure="total">62</span> KB over <span data-measure="requests">7</span> requests, everything included. Open the network tab and count.</p>
+      </div>
+
+      <div class="gate">
+        <h3>It works without JavaScript</h3>
+        <p>Content and navigation are HTML. Script is an enhancement, never a requirement, and never the thing standing between a reader and the page. This page's script is <span data-measure="js">0.9</span> KB and does one job.</p>
+        <p class="check mono">check this page: turn JavaScript off and reload. Nothing disappears.</p>
+      </div>
+
+      <div class="gate">
+        <h3>Reviewed and written down</h3>
+        <p>Code review as the default, not a favour. At Trufla I ran the review and knowledge-sharing sessions (delivery efficiency up 20%) and wrote the system design documentation — architecture diagrams and API references — that new engineers onboard from.</p>
+        <p class="check mono">check this page: view source. It is hand-written, commented where it needs to be, and short enough to read in one sitting.</p>
+      </div>
+    </section>
+
+    <section class="clause" id="evidence" aria-labelledby="evidence-h">
+      <h2 id="evidence-h"><span class="n mono" aria-hidden="true">04</span> Evidence</h2>
+      <p class="lead">The numbers, with where each one comes from.</p>
+      <ul class="facts">
+        <li><span class="fig mono">8 yrs</span><span>Front-end, from TIEC in 2018 to Brentford FC now.</span></li>
+        <li><span class="fig mono">+35%</span><span>Analytics access for coaches and analysts, from the player-performance dashboards at Brentford.</span></li>
+        <li><span class="fig mono">+40%</span><span>Accessibility, scalability and maintainability, from the reusable React component library at Trufla.</span></li>
+        <li><span class="fig mono">-25%</span><span>Load times across browsers, from the performance work at Trufla.</span></li>
+        <li><span class="fig mono">+20%</span><span>Delivery efficiency, from the code review and knowledge-sharing practice at Trufla.</span></li>
+        <li><span class="fig mono">20+</span><span>Students taught React at ITI; 90% of them in internships or jobs afterwards.</span></li>
+      </ul>
+      <p class="note">Measured at the time, by the team, not by me alone. Ask me in an interview and I will tell you what the baseline was and what I would measure differently now.</p>
+    </section>
+
+    <section class="clause" id="contact" aria-labelledby="contact-h">
+      <h2 id="contact-h"><span class="n mono" aria-hidden="true">05</span> Contact</h2>
+      <p class="lead">Open to senior front-end roles: remote from Cairo, or on site with relocation (Gulf, Europe).</p>
+      <p class="big"><a href="mailto:mohamed.adel.saleh77@gmail.com">mohamed.adel.saleh77@gmail.com</a></p>
+      <p class="note">The career version of this, written as a changelog: <a href="https://mohamed-adel-release-notes.vercel.app/">mohamed-adel-release-notes.vercel.app</a></p>
+      <ul class="links mono">
+        <li><a href="https://github.com/Mohamedadelsaleh">github.com/Mohamedadelsaleh</a></li>
+        <li><a href="https://www.linkedin.com/in/mohamed-adel-saleh/">linkedin.com/in/mohamed-adel-saleh</a></li>
+      </ul>
+    </section>
+
+  </main>
+</div>
+
+<footer class="foot">
+  <div class="shell mono">
+    <p>Hand-written HTML, CSS and one small script. No framework, no build step, no trackers, no third-party requests.</p>
+    <p>Set in Space Grotesk and JetBrains Mono, both self-hosted.</p>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
